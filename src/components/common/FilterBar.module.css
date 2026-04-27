@@ -1,0 +1,11 @@
+.bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.select {
+    min-width: 140px;
+    padding: 8px 32px 8px 12px;
+    font-size: 0.875rem;
+}

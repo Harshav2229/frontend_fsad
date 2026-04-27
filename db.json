@@ -1,0 +1,446 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Dr. Admin User",
+      "email": "admin@research.hub",
+      "password": "admin123",
+      "role": "admin",
+      "avatarUrl": "",
+      "bio": "Platform administrator and senior research coordinator.",
+      "department": "Administration",
+      "joinedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "u2",
+      "name": "Dr. Alice Sharma",
+      "email": "alice@research.hub",
+      "password": "alice123",
+      "role": "researcher",
+      "avatarUrl": "",
+      "bio": "Computational biology researcher focusing on genomics.",
+      "department": "Life Sciences",
+      "joinedAt": "2024-01-15T00:00:00.000Z"
+    },
+    {
+      "id": "u3",
+      "name": "Prof. James Wright",
+      "email": "james@research.hub",
+      "password": "james123",
+      "role": "researcher",
+      "avatarUrl": "",
+      "bio": "Astrophysicist and data science enthusiast.",
+      "department": "Physics",
+      "joinedAt": "2024-02-01T00:00:00.000Z"
+    },
+    {
+      "id": "u4",
+      "name": "Dr. Maya Patel",
+      "email": "maya@research.hub",
+      "password": "maya123",
+      "role": "researcher",
+      "avatarUrl": "",
+      "bio": "Climate change researcher and environmental scientist.",
+      "department": "Environmental Science",
+      "joinedAt": "2024-02-10T00:00:00.000Z"
+    },
+    {
+      "id": "u5",
+      "name": "Dr. Leo Chen",
+      "email": "leo@research.hub",
+      "password": "leo123",
+      "role": "researcher",
+      "avatarUrl": "",
+      "bio": "Machine learning researcher specializing in NLP.",
+      "department": "Computer Science",
+      "joinedAt": "2024-03-01T00:00:00.000Z"
+    },
+    {
+      "joinedAt": "2026-04-26T00:00:00.000Z",
+      "avatarUrl": "",
+      "bio": "",
+      "name": "Smoke Test",
+      "password": "abc123",
+      "role": "researcher",
+      "department": "",
+      "email": "smoke223ef345@example.com",
+      "id": "e9rQuxz"
+    },
+    {
+      "name": "Mohit",
+      "email": "majjimohit77@gmail.com",
+      "password": "555666",
+      "role": "researcher",
+      "avatarUrl": "",
+      "bio": "",
+      "department": "",
+      "joinedAt": "2026-04-25T19:47:18.635Z",
+      "id": "0tIZE53"
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "title": "Genomic Data Analysis Pipeline",
+      "description": "Developing an automated pipeline for processing and analyzing large-scale genomic datasets using machine learning algorithms to identify disease markers.",
+      "status": "active",
+      "ownerId": "u2",
+      "members": [
+        "u2",
+        "u3",
+        "u5",
+        4
+      ],
+      "startDate": "2024-01-15T00:00:00.000Z",
+      "endDate": "2024-12-31T00:00:00.000Z",
+      "milestones": [
+        "m1",
+        "m2",
+        "m3"
+      ],
+      "tags": [
+        "genomics",
+        "ML",
+        "bioinformatics"
+      ],
+      "progress": 65
+    },
+    {
+      "id": "p2",
+      "title": "Dark Matter Detection Study",
+      "description": "A collaborative study on novel approaches to dark matter detection using advanced particle physics instrumentation and data analysis techniques.",
+      "status": "active",
+      "ownerId": "u3",
+      "members": [
+        "u3",
+        "u4"
+      ],
+      "startDate": "2024-02-01T00:00:00.000Z",
+      "endDate": "2025-06-30T00:00:00.000Z",
+      "milestones": [
+        "m4",
+        "m5"
+      ],
+      "tags": [
+        "physics",
+        "particle",
+        "detection"
+      ],
+      "progress": 30
+    },
+    {
+      "id": "p3",
+      "title": "Climate Impact on Coastal Ecosystems",
+      "description": "Studying the long-term effects of climate change on coastal marine ecosystems with focus on biodiversity and carbon sequestration.",
+      "status": "planning",
+      "ownerId": "u4",
+      "members": [
+        "u4",
+        "u2"
+      ],
+      "startDate": "2024-04-01T00:00:00.000Z",
+      "endDate": "2026-03-31T00:00:00.000Z",
+      "milestones": [
+        "m6"
+      ],
+      "tags": [
+        "climate",
+        "ecology",
+        "marine"
+      ],
+      "progress": 10
+    },
+    {
+      "id": "p4",
+      "title": "NLP for Medical Records",
+      "description": "Applying natural language processing to extract structured information from unstructured medical records to improve patient care and research outcomes.",
+      "status": "archived",
+      "ownerId": "u5",
+      "members": [
+        "u5",
+        "u2"
+      ],
+      "startDate": "2023-06-01T00:00:00.000Z",
+      "endDate": "2024-01-31T00:00:00.000Z",
+      "milestones": [],
+      "tags": [
+        "NLP",
+        "medical",
+        "AI"
+      ],
+      "progress": 100
+    },
+    {
+      "title": "Data analytics",
+      "description": "DSV,DSV,aiml,python",
+      "status": "active",
+      "startDate": "2026-04-13T00:00:00.000Z",
+      "endDate": "2026-04-27T00:00:00.000Z",
+      "tags": [
+        "ML"
+      ],
+      "ownerId": "u5",
+      "members": [
+        "u5"
+      ],
+      "milestones": [],
+      "progress": 0,
+      "id": "p1777150658222"
+    },
+    {
+      "title": "System programming",
+      "description": "python,java,c,c++",
+      "status": "active",
+      "startDate": "2026-04-08T00:00:00.000Z",
+      "endDate": "2026-04-22T00:00:00.000Z",
+      "tags": [
+        "Hardware"
+      ],
+      "ownerId": "u5",
+      "members": [
+        "u5"
+      ],
+      "milestones": [],
+      "progress": 0,
+      "id": "p1777151547351"
+    },
+    {
+      "title": "Python full stack",
+      "description": "Python,fullstack,c,c++,java",
+      "status": "active",
+      "startDate": "2026-04-15T00:00:00.000Z",
+      "endDate": "2026-04-24T00:00:00.000Z",
+      "tags": [
+        "ML"
+      ],
+      "ownerId": "u7",
+      "members": [
+        "u7"
+      ],
+      "milestones": [],
+      "progress": 0,
+      "id": "p1777300419799"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "m1",
+      "projectId": "p1",
+      "title": "Data Collection & Preprocessing",
+      "description": "Gather genomic datasets from public repositories and preprocess for analysis.",
+      "dueDate": "2024-03-31T00:00:00.000Z",
+      "status": "done",
+      "assignees": [
+        "u2",
+        "u5"
+      ]
+    },
+    {
+      "id": "m2",
+      "projectId": "p1",
+      "title": "ML Model Development",
+      "description": "Design and train machine learning models for disease marker identification.",
+      "dueDate": "2024-07-31T00:00:00.000Z",
+      "status": "inprogress",
+      "assignees": [
+        "u5"
+      ]
+    },
+    {
+      "id": "m3",
+      "projectId": "p1",
+      "title": "Validation & Publication",
+      "description": "Validate model results and prepare findings for peer-reviewed publication.",
+      "dueDate": "2024-12-15T00:00:00.000Z",
+      "status": "todo",
+      "assignees": [
+        "u2",
+        "u3"
+      ]
+    },
+    {
+      "id": "m4",
+      "projectId": "p2",
+      "title": "Instrumentation Setup",
+      "description": "Configure and calibrate particle detection instruments.",
+      "dueDate": "2024-05-31T00:00:00.000Z",
+      "status": "done",
+      "assignees": [
+        "u3"
+      ]
+    },
+    {
+      "id": "m5",
+      "projectId": "p2",
+      "title": "Data Collection Phase",
+      "description": "Collect and log particle collision data over 6 months.",
+      "dueDate": "2024-12-31T00:00:00.000Z",
+      "status": "inprogress",
+      "assignees": [
+        "u3",
+        "u4"
+      ]
+    },
+    {
+      "id": "m6",
+      "projectId": "p3",
+      "title": "Literature Review & Planning",
+      "description": "Complete literature review and finalize field study plan.",
+      "dueDate": "2024-06-30T00:00:00.000Z",
+      "status": "inprogress",
+      "assignees": [
+        "u4"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "d1",
+      "projectId": "p1",
+      "title": "Genomics Pipeline Architecture",
+      "fileName": "pipeline_architecture.pdf",
+      "fileUrl": "https://www.w3.org/WAI/WCAG21/Techniques/pdf/PDF2.pdf",
+      "uploadedBy": "u2",
+      "uploadedAt": "2024-01-20T10:00:00.000Z",
+      "status": "approved",
+      "size": 2048576,
+      "type": "pdf"
+    },
+    {
+      "id": "d2",
+      "projectId": "p1",
+      "title": "Dataset Sources List",
+      "fileName": "dataset_sources.pdf",
+      "fileUrl": "https://www.w3.org/WAI/WCAG21/Techniques/pdf/PDF2.pdf",
+      "uploadedBy": "u5",
+      "uploadedAt": "2024-02-05T14:30:00.000Z",
+      "status": "approved",
+      "size": 512000,
+      "type": "pdf"
+    },
+    {
+      "id": "d3",
+      "projectId": "p1",
+      "title": "Model Performance Report",
+      "fileName": "model_performance.pdf",
+      "fileUrl": "https://www.w3.org/WAI/WCAG21/Techniques/pdf/PDF2.pdf",
+      "uploadedBy": "u5",
+      "uploadedAt": "2024-06-10T09:15:00.000Z",
+      "status": "pending",
+      "size": 1536000,
+      "type": "pdf"
+    },
+    {
+      "id": "d4",
+      "projectId": "p2",
+      "title": "Detector Calibration Notes",
+      "fileName": "calibration_notes.pdf",
+      "fileUrl": "https://www.w3.org/WAI/WCAG21/Techniques/pdf/PDF2.pdf",
+      "uploadedBy": "u3",
+      "uploadedAt": "2024-03-12T11:00:00.000Z",
+      "status": "approved",
+      "size": 768000,
+      "type": "pdf"
+    },
+    {
+      "id": "d5",
+      "projectId": "p3",
+      "title": "Coastal Survey Map",
+      "fileName": "coastal_survey.png",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/24701-nature-natural-beauty.jpg/1280px-24701-nature-natural-beauty.jpg",
+      "uploadedBy": "u4",
+      "uploadedAt": "2024-04-05T08:00:00.000Z",
+      "status": "approved",
+      "size": 3072000,
+      "type": "image"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg1",
+      "projectId": "p1",
+      "senderId": "u2",
+      "content": "Hi team! I've uploaded the initial pipeline architecture document. Please review and share your feedback.",
+      "attachments": [],
+      "createdAt": "2024-01-20T10:30:00.000Z"
+    },
+    {
+      "id": "msg2",
+      "projectId": "p1",
+      "senderId": "u5",
+      "content": "Great start! I've been looking at the preprocessing steps. We might need to add a normalization pass before the ML stage.",
+      "attachments": [],
+      "createdAt": "2024-01-21T09:15:00.000Z"
+    },
+    {
+      "id": "msg3",
+      "projectId": "p1",
+      "senderId": "u3",
+      "content": "Agreed. Also, should we consider using GPU acceleration for the training phase? It could cut time significantly.",
+      "attachments": [],
+      "createdAt": "2024-01-21T11:00:00.000Z"
+    },
+    {
+      "id": "msg4",
+      "projectId": "p1",
+      "senderId": "u2",
+      "content": "Good idea James! Let me check our compute budget. I'll update the architecture doc accordingly.",
+      "attachments": [],
+      "createdAt": "2024-01-22T08:45:00.000Z"
+    },
+    {
+      "id": "msg5",
+      "projectId": "p2",
+      "senderId": "u3",
+      "content": "Instrumentation is fully calibrated. Starting the first data collection run tomorrow morning.",
+      "attachments": [],
+      "createdAt": "2024-06-01T16:00:00.000Z"
+    },
+    {
+      "id": "msg6",
+      "projectId": "p2",
+      "senderId": "u4",
+      "content": "Excellent! I'll set up the logging pipeline on my end so we can capture everything in real time.",
+      "attachments": [],
+      "createdAt": "2024-06-01T16:30:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1",
+      "userId": "u2",
+      "title": "Document Approved",
+      "message": "Your document 'Genomics Pipeline Architecture' has been approved.",
+      "read": false,
+      "createdAt": "2024-01-21T08:00:00.000Z",
+      "type": "document"
+    },
+    {
+      "id": "n2",
+      "userId": "u2",
+      "title": "New Message",
+      "message": "James Wright replied in Genomic Data Analysis Pipeline.",
+      "read": false,
+      "createdAt": "2024-01-21T11:05:00.000Z",
+      "type": "message"
+    },
+    {
+      "id": "n3",
+      "userId": "u2",
+      "title": "Milestone Update",
+      "message": "ML Model Development milestone is now In Progress.",
+      "read": true,
+      "createdAt": "2024-05-01T09:00:00.000Z",
+      "type": "milestone"
+    },
+    {
+      "id": "n4",
+      "userId": "u1",
+      "title": "New Document Pending",
+      "message": "Document 'Model Performance Report' is pending approval.",
+      "read": false,
+      "createdAt": "2024-06-10T09:20:00.000Z",
+      "type": "document"
+    }
+  ]
+}

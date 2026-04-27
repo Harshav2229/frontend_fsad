@@ -1,0 +1,159 @@
+.page {
+    min-height: 100vh;
+}
+
+.content {
+    max-width: var(--max-content-width);
+    margin: 0 auto;
+    padding: calc(var(--header-height) + 32px) 24px 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.pageHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.pageHeader h1 {
+    font-size: 1.875rem;
+    margin-bottom: 4px;
+}
+
+.toolbar {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.searchWrap {
+    flex: 1;
+    min-width: 220px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+/* Project Card */
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    text-decoration: none;
+    transition: all var(--transition-base);
+    box-shadow: var(--shadow-card);
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg), 0 0 20px var(--color-primary-glow);
+    border-color: var(--color-primary);
+}
+
+.cardTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.memberCount {
+    font-size: 0.8125rem;
+    color: var(--color-text-muted);
+}
+
+.cardTitle {
+    font-size: 1.0625rem;
+    font-weight: 700;
+    color: var(--color-text);
+    line-height: 1.35;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.cardDesc {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    line-height: 1.6;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.cardTags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tag {
+    padding: 3px 10px;
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.cardProgress {
+    margin-top: 4px;
+}
+
+.cardFooter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid var(--color-border);
+    font-size: 0.8125rem;
+}
+
+.owner {
+    color: var(--color-text-muted);
+}
+
+.cardLink {
+    color: var(--color-primary-light);
+    font-weight: 600;
+}
+
+.cardActions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+@media (max-width: 600px) {
+    .content {
+        padding-top: calc(var(--header-height) + 16px);
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .toolbar {
+        flex-direction: column;
+    }
+
+    .searchWrap {
+        width: 100%;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}

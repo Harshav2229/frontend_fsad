@@ -1,0 +1,451 @@
+.loadPage {
+    min-height: 100vh;
+}
+
+.loadCenter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: calc(100vh - var(--header-height));
+}
+
+.page {
+    min-height: 100vh;
+    background: var(--color-bg);
+}
+
+.content {
+    max-width: var(--max-content-width);
+    margin: 0 auto;
+    padding: calc(var(--header-height) + 32px) 24px 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+/* Welcome */
+.welcome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 32px;
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.12), rgba(6, 182, 212, 0.08));
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    flex-wrap: wrap;
+}
+
+.welcomeGreet {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+    margin-bottom: 6px;
+}
+
+.welcomeName {
+    font-size: 1.75rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.welcomeRole {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.welcomeActions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* Researcher workspace */
+.researcherWorkspace {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: 24px;
+}
+
+.workspaceHint {
+    color: var(--color-text-muted);
+    font-size: 0.875rem;
+    margin-top: 6px;
+}
+
+.workspaceGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.workspaceCard {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 16px;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    background: var(--color-surface-2);
+    text-decoration: none;
+    color: var(--color-text);
+    transition: transform var(--transition-fast), border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.workspaceCard:hover {
+    transform: translateY(-2px);
+    border-color: var(--color-primary);
+    background: var(--color-surface-3);
+}
+
+.workspaceIcon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(99, 102, 241, 0.12);
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.workspaceCard h3 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.workspaceCard p {
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: var(--color-text-muted);
+}
+
+/* Two-column grid */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 24px;
+    align-items: start;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Stat cards */
+.statsRow {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 16px;
+}
+
+.statCard {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-left: 3px solid var(--accent, var(--color-primary));
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.statIcon {
+    font-size: 1.4rem;
+    margin-bottom: 4px;
+}
+
+.statValue {
+    font-size: 1.75rem;
+    font-weight: 800;
+    font-family: var(--font-display);
+    color: var(--color-text);
+}
+
+.statLabel {
+    font-size: 0.8125rem;
+    color: var(--color-text-muted);
+    font-weight: 500;
+}
+
+.statSub {
+    font-size: 0.75rem;
+    color: var(--color-text-faint);
+}
+
+/* Sections */
+.section {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+}
+
+.sectionHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.sectionHeader h2,
+.sectionHeader h3 {
+    font-size: 1.0625rem;
+    font-weight: 700;
+}
+
+.emptyBox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 32px;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.emptyBox span {
+    font-size: 2rem;
+}
+
+.emptyBox a {
+    color: var(--color-primary-light);
+}
+
+/* Project rows */
+.projectList {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.projectRow {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 12px;
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    transition: background var(--transition-fast);
+    border: 1px solid transparent;
+}
+
+.projectRow:hover {
+    background: var(--color-surface-2);
+    border-color: var(--color-border);
+}
+
+.projectInfo {
+    flex: 1;
+    min-width: 0;
+}
+
+.projectTitle {
+    font-weight: 600;
+    font-size: 0.9375rem;
+    color: var(--color-text);
+    margin-bottom: 3px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.projectMeta {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+}
+
+.projectRight {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.progressWrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.progressPct {
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+    width: 28px;
+}
+
+/* Sidebar */
+.sideSection {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.sideSection h3 {
+    font-size: 0.9375rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.quickActions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.qaBtn {
+    justify-content: flex-start;
+    font-size: 0.875rem;
+}
+
+/* User list */
+.userList {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.userRow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.userRow:last-child {
+    border-bottom: none;
+}
+
+.userInfo {
+    flex: 1;
+    min-width: 0;
+}
+
+.userName {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-text);
+}
+
+.userEmail {
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Progress stats */
+.progressStats {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.progressStat {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--color-border);
+    font-size: 0.875rem;
+}
+
+.progressStat:last-child {
+    border-bottom: none;
+}
+
+.progressStat span {
+    color: var(--color-text-muted);
+}
+
+.progressStat strong {
+    color: var(--color-text);
+    font-weight: 700;
+}
+
+/* Alert card */
+.alertCard {
+    border-color: rgba(245, 158, 11, 0.3);
+    background: rgba(245, 158, 11, 0.05);
+}
+
+.alertCard h3 {
+    color: var(--color-warning);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .workspaceGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .sidebar>* {
+        flex: 1;
+        min-width: 280px;
+    }
+}
+
+@media (max-width: 600px) {
+    .content {
+        padding-top: calc(var(--header-height) + 16px);
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .welcome {
+        padding: 20px;
+    }
+
+    .welcomeName {
+        font-size: 1.375rem;
+    }
+
+    .welcomeActions {
+        width: 100%;
+    }
+
+    .welcomeActions a {
+        flex: 1;
+        justify-content: center;
+    }
+
+    .statsRow {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projectRight {
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 6px;
+    }
+
+    .sidebar {
+        flex-direction: column;
+    }
+}

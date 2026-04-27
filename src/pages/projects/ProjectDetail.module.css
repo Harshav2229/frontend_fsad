@@ -1,0 +1,261 @@
+.page {
+    min-height: 100vh;
+}
+
+.content {
+    max-width: var(--max-content-width);
+    margin: 0 auto;
+    padding: calc(var(--header-height) + 24px) 24px 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+}
+
+.breadcrumb a {
+    color: var(--color-primary-light);
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+/* Project Header */
+.projectHeader {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 28px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+}
+
+.headerLeft {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.titleRow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.titleRow h1 {
+    font-size: 1.625rem;
+    font-weight: 800;
+}
+
+.desc {
+    color: var(--color-text-muted);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    max-width: 700px;
+}
+
+.meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 0.8125rem;
+    color: var(--color-text-muted);
+}
+
+.tag {
+    background: rgba(99, 102, 241, .12);
+    color: var(--color-primary-light);
+    border: 1px solid rgba(99, 102, 241, .2);
+    border-radius: var(--radius-full);
+    padding: 2px 10px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.headerActions {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    gap: 4px;
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: 0;
+}
+
+.tab {
+    padding: 10px 18px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-text-muted);
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    transition: all var(--transition-fast);
+    text-decoration: none;
+    display: inline-block;
+}
+
+.tab:hover {
+    color: var(--color-text);
+}
+
+.tab.activeTab {
+    color: var(--color-primary-light);
+    border-bottom-color: var(--color-primary);
+}
+
+/* Tab content */
+.tabContent {
+    margin-top: 4px;
+}
+
+/* Overview grid */
+.overviewGrid {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 20px;
+    align-items: start;
+}
+
+.mainCol {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sideCol {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.infoCard h2 {
+    font-size: 1.0625rem;
+    font-weight: 700;
+}
+
+.progressSection {
+    margin-top: 24px;
+}
+
+.milestoneCounts {
+    display: flex;
+    gap: 16px;
+    margin-top: 10px;
+    font-size: 0.8125rem;
+    color: var(--color-text-muted);
+}
+
+/* Members */
+.membersCard h3,
+.quickNav h3 {
+    font-size: 0.9375rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.memberList {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.memberRow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px;
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    transition: background var(--transition-fast);
+}
+
+.memberRow:hover {
+    background: var(--color-surface-2);
+}
+
+.memberName {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-text);
+}
+
+.memberRole {
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+}
+
+.ownerBadge {
+    margin-left: auto;
+    font-size: 0.65rem;
+    padding: 2px 8px;
+    background: rgba(99, 102, 241, .15);
+    color: var(--color-primary-light);
+    border-radius: var(--radius-full);
+    border: 1px solid rgba(99, 102, 241, .2);
+}
+
+.navButtons {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.navButtons a {
+    justify-content: flex-start;
+}
+
+@media (max-width: 1024px) {
+    .overviewGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .sideCol {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .sideCol>* {
+        flex: 1;
+        min-width: 260px;
+    }
+}
+
+@media (max-width: 600px) {
+    .content {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .projectHeader {
+        padding: 20px;
+    }
+
+    .tabs {
+        overflow-x: auto;
+    }
+
+    .overviewGrid {
+        grid-template-columns: 1fr;
+    }
+}

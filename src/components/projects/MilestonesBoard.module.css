@@ -1,0 +1,142 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.topBar {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    align-items: start;
+}
+
+.column {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.colHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--color-border);
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: var(--col-color, var(--color-text));
+}
+
+.colCount {
+    background: var(--color-surface-2);
+    color: var(--color-text-muted);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 1px 8px;
+}
+
+.dropZone {
+    padding: 10px;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition: background var(--transition-fast);
+}
+
+.draggingOver {
+    background: rgba(99, 102, 241, .06);
+}
+
+.card {
+    background: var(--color-surface-2);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    position: relative;
+    transition: box-shadow var(--transition-fast), border-color var(--transition-fast);
+    cursor: grab;
+}
+
+.card:hover {
+    border-color: var(--color-primary);
+    box-shadow: 0 2px 12px var(--color-primary-glow);
+}
+
+.dragging {
+    box-shadow: var(--shadow-lg);
+    transform: rotate(1.5deg);
+    background: var(--color-surface-3);
+}
+
+.cardTitle {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-text);
+    padding-right: 20px;
+}
+
+.cardDesc {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+    line-height: 1.5;
+}
+
+.cardMeta {
+    font-size: 0.75rem;
+    color: var(--color-text-faint);
+}
+
+.assignees {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.deleteBtn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: transparent;
+    border: none;
+    color: var(--color-text-faint);
+    font-size: 0.75rem;
+    cursor: pointer;
+    padding: 2px 5px;
+    border-radius: 4px;
+    transition: all var(--transition-fast);
+    line-height: 1;
+}
+
+.deleteBtn:hover {
+    background: rgba(239, 68, 68, .15);
+    color: var(--color-danger);
+}
+
+.emptyCol {
+    text-align: center;
+    padding: 24px 16px;
+    font-size: 0.8rem;
+    color: var(--color-text-faint);
+    border: 2px dashed var(--color-border);
+    border-radius: var(--radius-md);
+    margin: 4px;
+}
+
+@media (max-width: 768px) {
+    .board {
+        grid-template-columns: 1fr;
+    }
+}
